@@ -14,6 +14,7 @@
 # FinPara
 # Mostrar positivos, negativos y ceros
 # Fin
+#fecha de creacion: 7/03/2026 
 
 positivos = 0
 negativos = 0

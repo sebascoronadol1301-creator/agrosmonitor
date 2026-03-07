@@ -5,6 +5,7 @@
 #  Mostrar numero "x" i "=" resultado 
 # FinPara 
 # Fin
+#fecha de creacion: 7/03/2026 
 numero = int(input("Ingrese un número: "))
 
 for i in range(1, 11):

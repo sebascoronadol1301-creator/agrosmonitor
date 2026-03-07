@@ -7,6 +7,7 @@
 # FinPara
 # Mostrar suma
 # Fin
+#fecha de creacion: 7/03/2026 
 
 N = int(input("Ingrese un numero: "))
 suma = 0

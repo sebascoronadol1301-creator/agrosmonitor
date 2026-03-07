@@ -9,6 +9,7 @@
 # FinPara
 # Mostrar contador
 # Fin
+#fecha de creacion: 7/03/2026 
 
 palabra = input("Ingrese una palabra: ")
 contador = 0

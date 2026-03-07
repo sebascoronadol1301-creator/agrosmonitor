@@ -8,6 +8,7 @@
 # FinPara
 # Mostrar total
 # Fin
+#fecha de creacion: 7/03/2026 
 
 N = int(input("Cuantos productos ingresara?: "))
 total = 0

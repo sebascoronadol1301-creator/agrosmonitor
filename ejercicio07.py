@@ -8,6 +8,7 @@
 # promedio = suma / 5
 # Mostrar promedio
 # Fin
+#fecha de creacion: 7/03/2026 
 
 suma = 0
 
