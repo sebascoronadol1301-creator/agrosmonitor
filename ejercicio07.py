@@ -16,4 +16,4 @@ for i in range(5):
     suma += nota
 
 promedio = suma / 5
-print("El promedio es:", promedio)
+print("El promedio es:", promedio)  
